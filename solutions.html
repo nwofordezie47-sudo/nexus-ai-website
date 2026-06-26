@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus AI | Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .pricing-card {
+            position: relative;
+            overflow: hidden;
+        }
+        .popular-tag {
+            position: absolute;
+            top: 20px;
+            right: -30px;
+            background: var(--accent);
+            color: var(--bg-dark);
+            padding: 5px 40px;
+            transform: rotate(45deg);
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        .price {
+            font-size: 2.5rem;
+            font-family: 'Orbitron', sans-serif;
+            color: #fff;
+            margin: 1rem 0;
+        }
+        .price span {
+            font-size: 1rem;
+            color: var(--text-muted);
+        }
+        .feature-list {
+            margin: 2rem 0;
+        }
+        .feature-list li {
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .check {
+            color: var(--accent);
+        }
+        
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            background: rgba(17, 34, 64, 0.5);
+            border: 1px solid var(--glass-border);
+            color: white;
+            margin-bottom: 1rem;
+            border-radius: 4px;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar glass">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">NEXUS<span style="color:white">AI</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="solutions.html" style="color: var(--accent);">Solutions</a></li>
+            </ul>
+            <a href="solutions.html" class="btn btn-filled">Get Access</a>
+        </div>
+    </nav>
+
+    <header class="hero" style="min-height: 50vh;">
+        <div class="container hero-content">
+            <h1 class="fade-in">Processing Power for<br>Every Purpose</h1>
+            <p class="fade-in delay-1">Scale your cognitive capabilities from individual research assistants to planetary-scale simulations.</p>
+        </div>
+    </header>
+
+    <section class="container features">
+        <div class="grid-3">
+            <div class="feature-card glass fade-in-scroll">
+                <h3>Basic Node</h3>
+                <div class="price">500<span>/mo</span></div>
+                <p>For startups and small research teams.</p>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check check"></i> 1 PetaFLOP Processing</li>
+                    <li><i class="fa-solid fa-check check"></i> Basic Predictive Models</li>
+                    <li><i class="fa-solid fa-check check"></i> 24/7 Support Bot</li>
+                </ul>
+                <a href="#" class="btn" style="width: 100%; text-align: center;">Select Plan</a>
+            </div>
+            
+            <div class="feature-card glass fade-in-scroll pricing-card" style="border-color: var(--accent); transform: scale(1.05);">
+                <div class="popular-tag">BEST</div>
+                <h3>Neural Cluster</h3>
+                <div class="price">2,500<span>/mo</span></div>
+                <p>For enterprise-grade cognitive tasks.</p>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check check"></i> 50 PetaFLOPS Processing</li>
+                    <li><i class="fa-solid fa-check check"></i> Advanced Emotion Engine</li>
+                    <li><i class="fa-solid fa-check check"></i> Dedicated Quantum Core</li>
+                    <li><i class="fa-solid fa-check check"></i> Custom API Access</li>
+                </ul>
+                <a href="#" class="btn btn-filled" style="width: 100%; text-align: center;">Select Plan</a>
+            </div>
+            
+            <div class="feature-card glass fade-in-scroll">
+                <h3>Hive Mind</h3>
+                <div class="price">10k+<span>/mo</span></div>
+                <p>Global integration for governments.</p>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check check"></i> Unlimited Processing</li>
+                    <li><i class="fa-solid fa-check check"></i> Full Source Code Access</li>
+                    <li><i class="fa-solid fa-check check"></i> On-site Engineering Team</li>
+                </ul>
+                <a href="#" class="btn" style="width: 100%; text-align: center;">Contact Sales</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" style="padding: 50px 0 100px;">
+        <div class="glass" style="max-width: 600px; margin: 0 auto; padding: 3rem;">
+            <h2 class="section-title">Request Access</h2>
+            <form>
+                <div>
+                    <label style="display: block; margin-bottom: 0.5rem;">Entity Name</label>
+                    <input type="text" placeholder="John Doe">
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 0.5rem;">Corporate ID / Email</label>
+                    <input type="email" placeholder="john@company.com">
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 0.5rem;">Intent</label>
+                    <textarea rows="4" placeholder="Describe your use case..."></textarea>
+                </div>
+                <button type="button" class="btn btn-filled" style="width: 100%;">Transmit Request</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2050 Nexus AI Corp. All Neural Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
